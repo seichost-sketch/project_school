@@ -1,0 +1,13 @@
+#include <stdio.h>
+void main()
+{
+    char ch;
+    printf("enter your simbol:");
+    scanf("%c", &ch);
+    if(ch>='a' && ch<='z'){
+        ch=ch-32;
+        printf("%c\n", ch);
+    } else {
+        printf("other symbol\n");
+    }
+}
